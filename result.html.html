@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>COLLEGE RESULT PORTAL</h2>
+
+<input type="number" id="no" placeholder="Enter Reg No">
+<button onclick="showResult()">Get Result</button>
+
+<p id="result"></p>
+
+<script>
+function showResult() {
+    const students = [
+{
+regno: 103,
+name: "arun",
+            ip: 90,
+            result: "Pass"
+        },
+        {
+            regno: 104,
+            name: "vishnu",
+            ip: 89,
+            result: "Pass"
+        }
+    ];
+
+    var input = document.getElementById("no").value;
+    var found = false;
+
+    for (let i = 0; i < students.length; i++) {
+        if (students[i].regno == input) {
+            document.getElementById("result").innerHTML =
+                "Reg No: " + students[i].regno + "<br>" +
+                "Name: " + students[i].name + "<br>" +
+                "Marks: " + students[i].ip + "<br>" +
+                "Result: " + students[i].result;
+            found = true;
+ break;
+}
+}
+</script>
+</body>
+</html>

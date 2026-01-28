@@ -1,0 +1,21 @@
+<form onsubmit="return validateForm()">
+Username:<input type="text" id="username"><br><br>
+Password:<input type="password" id="password"><br><br>
+<input type="submit" value="Login">
+</form>
+<script>
+function validateForm() {
+let user=document.getElementById("username").value;
+let pass=document.getElementById("password").value;
+if (user==="") {
+alert("Username cannot be empty");
+return false;
+}
+if(pass.length<6) {
+alert("Password must be at least 6 characters");
+return false;
+}
+alert("Validation Successful");
+return true;
+}
+</script>
